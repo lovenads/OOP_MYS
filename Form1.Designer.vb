@@ -24,44 +24,55 @@ Partial Class Form1
     Private Sub InitializeComponent()
         Me.components = New System.ComponentModel.Container()
         Me.ContextMenuStrip1 = New System.Windows.Forms.ContextMenuStrip(Me.components)
-        Me.TextBox1 = New System.Windows.Forms.TextBox()
-        Me.TextBox2 = New System.Windows.Forms.TextBox()
-        Me.TextBox3 = New System.Windows.Forms.TextBox()
+        Me.txtLN = New System.Windows.Forms.TextBox()
+        Me.txtMI = New System.Windows.Forms.TextBox()
+        Me.txtFN = New System.Windows.Forms.TextBox()
         Me.Label1 = New System.Windows.Forms.Label()
         Me.Label2 = New System.Windows.Forms.Label()
         Me.Label3 = New System.Windows.Forms.Label()
         Me.Label4 = New System.Windows.Forms.Label()
         Me.Label5 = New System.Windows.Forms.Label()
-        Me.ComboBox2 = New System.Windows.Forms.ComboBox()
-        Me.TextBox4 = New System.Windows.Forms.TextBox()
-        Me.TextBox5 = New System.Windows.Forms.TextBox()
-        Me.RadioButton1 = New System.Windows.Forms.RadioButton()
-        Me.RadioButton2 = New System.Windows.Forms.RadioButton()
+        Me.cboSUFFIX = New System.Windows.Forms.ComboBox()
+        Me.txtPLACE = New System.Windows.Forms.TextBox()
+        Me.txtAGE = New System.Windows.Forms.TextBox()
+        Me.rbMALE = New System.Windows.Forms.RadioButton()
+        Me.rbFEMALE = New System.Windows.Forms.RadioButton()
         Me.Label6 = New System.Windows.Forms.Label()
         Me.Label7 = New System.Windows.Forms.Label()
         Me.Label8 = New System.Windows.Forms.Label()
         Me.Label9 = New System.Windows.Forms.Label()
-        Me.DateTimePicker1 = New System.Windows.Forms.DateTimePicker()
+        Me.brtDATE = New System.Windows.Forms.DateTimePicker()
         Me.Label10 = New System.Windows.Forms.Label()
         Me.Label11 = New System.Windows.Forms.Label()
-        Me.ComboBox1 = New System.Windows.Forms.ComboBox()
+        Me.cbboCIVIL = New System.Windows.Forms.ComboBox()
         Me.Label12 = New System.Windows.Forms.Label()
-        Me.TextBox6 = New System.Windows.Forms.TextBox()
+        Me.txtNATIONALITY = New System.Windows.Forms.TextBox()
         Me.Label13 = New System.Windows.Forms.Label()
         Me.Label14 = New System.Windows.Forms.Label()
-        Me.TextBox7 = New System.Windows.Forms.TextBox()
-        Me.TextBox8 = New System.Windows.Forms.TextBox()
-        Me.TextBox9 = New System.Windows.Forms.TextBox()
+        Me.txtEMAILADD = New System.Windows.Forms.TextBox()
+        Me.txtCONTACT = New System.Windows.Forms.TextBox()
+        Me.txtTELEPHONE = New System.Windows.Forms.TextBox()
         Me.Label15 = New System.Windows.Forms.Label()
         Me.Label16 = New System.Windows.Forms.Label()
         Me.Label17 = New System.Windows.Forms.Label()
         Me.Label18 = New System.Windows.Forms.Label()
-        Me.RichTextBox1 = New System.Windows.Forms.RichTextBox()
-        Me.Button1 = New System.Windows.Forms.Button()
-        Me.Button2 = New System.Windows.Forms.Button()
+        Me.rtbADDRESS = New System.Windows.Forms.RichTextBox()
+        Me.btnCLEAR = New System.Windows.Forms.Button()
+        Me.btnSUBMIT = New System.Windows.Forms.Button()
         Me.Label19 = New System.Windows.Forms.Label()
-        Me.CheckBox1 = New System.Windows.Forms.CheckBox()
-        Me.CheckBox2 = New System.Windows.Forms.CheckBox()
+        Me.cbCONDI1 = New System.Windows.Forms.CheckBox()
+        Me.cbCONDI2 = New System.Windows.Forms.CheckBox()
+        Me.Label20 = New System.Windows.Forms.Label()
+        Me.Label21 = New System.Windows.Forms.Label()
+        Me.Label22 = New System.Windows.Forms.Label()
+        Me.Label23 = New System.Windows.Forms.Label()
+        Me.Label24 = New System.Windows.Forms.Label()
+        Me.Label25 = New System.Windows.Forms.Label()
+        Me.Label26 = New System.Windows.Forms.Label()
+        Me.Label27 = New System.Windows.Forms.Label()
+        Me.Label28 = New System.Windows.Forms.Label()
+        Me.Label29 = New System.Windows.Forms.Label()
+        Me.Label30 = New System.Windows.Forms.Label()
         Me.SuspendLayout()
         '
         'ContextMenuStrip1
@@ -69,32 +80,33 @@ Partial Class Form1
         Me.ContextMenuStrip1.Name = "ContextMenuStrip1"
         Me.ContextMenuStrip1.Size = New System.Drawing.Size(61, 4)
         '
-        'TextBox1
+        'txtLN
         '
-        Me.TextBox1.Font = New System.Drawing.Font("Microsoft Sans Serif", 12.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.TextBox1.Location = New System.Drawing.Point(45, 143)
-        Me.TextBox1.Multiline = True
-        Me.TextBox1.Name = "TextBox1"
-        Me.TextBox1.Size = New System.Drawing.Size(280, 24)
-        Me.TextBox1.TabIndex = 0
+        Me.txtLN.BackColor = System.Drawing.SystemColors.Window
+        Me.txtLN.Font = New System.Drawing.Font("Microsoft Sans Serif", 12.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.txtLN.Location = New System.Drawing.Point(45, 143)
+        Me.txtLN.Multiline = True
+        Me.txtLN.Name = "txtLN"
+        Me.txtLN.Size = New System.Drawing.Size(280, 24)
+        Me.txtLN.TabIndex = 0
         '
-        'TextBox2
+        'txtMI
         '
-        Me.TextBox2.Font = New System.Drawing.Font("Microsoft Sans Serif", 9.75!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.TextBox2.Location = New System.Drawing.Point(656, 145)
-        Me.TextBox2.Multiline = True
-        Me.TextBox2.Name = "TextBox2"
-        Me.TextBox2.Size = New System.Drawing.Size(80, 25)
-        Me.TextBox2.TabIndex = 2
+        Me.txtMI.Font = New System.Drawing.Font("Microsoft Sans Serif", 9.75!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.txtMI.Location = New System.Drawing.Point(656, 145)
+        Me.txtMI.Multiline = True
+        Me.txtMI.Name = "txtMI"
+        Me.txtMI.Size = New System.Drawing.Size(80, 25)
+        Me.txtMI.TabIndex = 2
         '
-        'TextBox3
+        'txtFN
         '
-        Me.TextBox3.Font = New System.Drawing.Font("Microsoft Sans Serif", 9.75!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.TextBox3.Location = New System.Drawing.Point(348, 143)
-        Me.TextBox3.Multiline = True
-        Me.TextBox3.Name = "TextBox3"
-        Me.TextBox3.Size = New System.Drawing.Size(280, 25)
-        Me.TextBox3.TabIndex = 3
+        Me.txtFN.Font = New System.Drawing.Font("Microsoft Sans Serif", 9.75!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.txtFN.Location = New System.Drawing.Point(348, 143)
+        Me.txtFN.Multiline = True
+        Me.txtFN.Name = "txtFN"
+        Me.txtFN.Size = New System.Drawing.Size(280, 25)
+        Me.txtFN.TabIndex = 3
         '
         'Label1
         '
@@ -146,59 +158,59 @@ Partial Class Form1
         Me.Label5.TabIndex = 8
         Me.Label5.Text = "M.I"
         '
-        'ComboBox2
+        'cboSUFFIX
         '
-        Me.ComboBox2.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList
-        Me.ComboBox2.FlatStyle = System.Windows.Forms.FlatStyle.Flat
-        Me.ComboBox2.Font = New System.Drawing.Font("Microsoft Sans Serif", 9.75!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.ComboBox2.FormattingEnabled = True
-        Me.ComboBox2.Items.AddRange(New Object() {"100"})
-        Me.ComboBox2.Location = New System.Drawing.Point(769, 146)
-        Me.ComboBox2.Name = "ComboBox2"
-        Me.ComboBox2.Size = New System.Drawing.Size(92, 24)
-        Me.ComboBox2.TabIndex = 10
+        Me.cboSUFFIX.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList
+        Me.cboSUFFIX.FlatStyle = System.Windows.Forms.FlatStyle.Flat
+        Me.cboSUFFIX.Font = New System.Drawing.Font("Microsoft Sans Serif", 9.75!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.cboSUFFIX.FormattingEnabled = True
+        Me.cboSUFFIX.Items.AddRange(New Object() {"100"})
+        Me.cboSUFFIX.Location = New System.Drawing.Point(769, 146)
+        Me.cboSUFFIX.Name = "cboSUFFIX"
+        Me.cboSUFFIX.Size = New System.Drawing.Size(92, 24)
+        Me.cboSUFFIX.TabIndex = 10
         '
-        'TextBox4
+        'txtPLACE
         '
-        Me.TextBox4.Font = New System.Drawing.Font("Microsoft Sans Serif", 9.75!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.TextBox4.Location = New System.Drawing.Point(45, 205)
-        Me.TextBox4.Multiline = True
-        Me.TextBox4.Name = "TextBox4"
-        Me.TextBox4.Size = New System.Drawing.Size(280, 24)
-        Me.TextBox4.TabIndex = 11
+        Me.txtPLACE.Font = New System.Drawing.Font("Microsoft Sans Serif", 9.75!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.txtPLACE.Location = New System.Drawing.Point(45, 205)
+        Me.txtPLACE.Multiline = True
+        Me.txtPLACE.Name = "txtPLACE"
+        Me.txtPLACE.Size = New System.Drawing.Size(280, 24)
+        Me.txtPLACE.TabIndex = 11
         '
-        'TextBox5
+        'txtAGE
         '
-        Me.TextBox5.Font = New System.Drawing.Font("Microsoft Sans Serif", 9.75!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.TextBox5.Location = New System.Drawing.Point(656, 207)
-        Me.TextBox5.Multiline = True
-        Me.TextBox5.Name = "TextBox5"
-        Me.TextBox5.Size = New System.Drawing.Size(80, 24)
-        Me.TextBox5.TabIndex = 12
+        Me.txtAGE.Font = New System.Drawing.Font("Microsoft Sans Serif", 9.75!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.txtAGE.Location = New System.Drawing.Point(656, 207)
+        Me.txtAGE.Multiline = True
+        Me.txtAGE.Name = "txtAGE"
+        Me.txtAGE.Size = New System.Drawing.Size(80, 24)
+        Me.txtAGE.TabIndex = 12
         '
-        'RadioButton1
+        'rbMALE
         '
-        Me.RadioButton1.AutoSize = True
-        Me.RadioButton1.Font = New System.Drawing.Font("Microsoft Sans Serif", 11.25!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.RadioButton1.Location = New System.Drawing.Point(901, 148)
-        Me.RadioButton1.Name = "RadioButton1"
-        Me.RadioButton1.Size = New System.Drawing.Size(58, 22)
-        Me.RadioButton1.TabIndex = 13
-        Me.RadioButton1.TabStop = True
-        Me.RadioButton1.Text = "Male"
-        Me.RadioButton1.UseVisualStyleBackColor = True
+        Me.rbMALE.AutoSize = True
+        Me.rbMALE.Font = New System.Drawing.Font("Microsoft Sans Serif", 11.25!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.rbMALE.Location = New System.Drawing.Point(901, 148)
+        Me.rbMALE.Name = "rbMALE"
+        Me.rbMALE.Size = New System.Drawing.Size(58, 22)
+        Me.rbMALE.TabIndex = 13
+        Me.rbMALE.TabStop = True
+        Me.rbMALE.Text = "Male"
+        Me.rbMALE.UseVisualStyleBackColor = True
         '
-        'RadioButton2
+        'rbFEMALE
         '
-        Me.RadioButton2.AutoSize = True
-        Me.RadioButton2.Font = New System.Drawing.Font("Microsoft Sans Serif", 11.25!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.RadioButton2.Location = New System.Drawing.Point(965, 148)
-        Me.RadioButton2.Name = "RadioButton2"
-        Me.RadioButton2.Size = New System.Drawing.Size(75, 22)
-        Me.RadioButton2.TabIndex = 14
-        Me.RadioButton2.TabStop = True
-        Me.RadioButton2.Text = "Female"
-        Me.RadioButton2.UseVisualStyleBackColor = True
+        Me.rbFEMALE.AutoSize = True
+        Me.rbFEMALE.Font = New System.Drawing.Font("Microsoft Sans Serif", 11.25!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.rbFEMALE.Location = New System.Drawing.Point(965, 148)
+        Me.rbFEMALE.Name = "rbFEMALE"
+        Me.rbFEMALE.Size = New System.Drawing.Size(75, 22)
+        Me.rbFEMALE.TabIndex = 14
+        Me.rbFEMALE.TabStop = True
+        Me.rbFEMALE.Text = "Female"
+        Me.rbFEMALE.UseVisualStyleBackColor = True
         '
         'Label6
         '
@@ -239,13 +251,13 @@ Partial Class Form1
         Me.Label9.Size = New System.Drawing.Size(0, 18)
         Me.Label9.TabIndex = 18
         '
-        'DateTimePicker1
+        'brtDATE
         '
-        Me.DateTimePicker1.Font = New System.Drawing.Font("Microsoft Sans Serif", 11.25!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.DateTimePicker1.Location = New System.Drawing.Point(348, 206)
-        Me.DateTimePicker1.Name = "DateTimePicker1"
-        Me.DateTimePicker1.Size = New System.Drawing.Size(269, 24)
-        Me.DateTimePicker1.TabIndex = 19
+        Me.brtDATE.Font = New System.Drawing.Font("Microsoft Sans Serif", 11.25!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.brtDATE.Location = New System.Drawing.Point(348, 206)
+        Me.brtDATE.Name = "brtDATE"
+        Me.brtDATE.Size = New System.Drawing.Size(269, 24)
+        Me.brtDATE.TabIndex = 19
         '
         'Label10
         '
@@ -267,14 +279,14 @@ Partial Class Form1
         Me.Label11.TabIndex = 21
         Me.Label11.Text = "Birth Date"
         '
-        'ComboBox1
+        'cbboCIVIL
         '
-        Me.ComboBox1.Font = New System.Drawing.Font("Microsoft Sans Serif", 11.25!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.ComboBox1.FormattingEnabled = True
-        Me.ComboBox1.Location = New System.Drawing.Point(769, 205)
-        Me.ComboBox1.Name = "ComboBox1"
-        Me.ComboBox1.Size = New System.Drawing.Size(128, 26)
-        Me.ComboBox1.TabIndex = 22
+        Me.cbboCIVIL.Font = New System.Drawing.Font("Microsoft Sans Serif", 11.25!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.cbboCIVIL.FormattingEnabled = True
+        Me.cbboCIVIL.Location = New System.Drawing.Point(769, 205)
+        Me.cbboCIVIL.Name = "cbboCIVIL"
+        Me.cbboCIVIL.Size = New System.Drawing.Size(128, 26)
+        Me.cbboCIVIL.TabIndex = 22
         '
         'Label12
         '
@@ -286,14 +298,14 @@ Partial Class Form1
         Me.Label12.TabIndex = 23
         Me.Label12.Text = "Civil Status"
         '
-        'TextBox6
+        'txtNATIONALITY
         '
-        Me.TextBox6.Font = New System.Drawing.Font("Microsoft Sans Serif", 9.75!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.TextBox6.Location = New System.Drawing.Point(915, 207)
-        Me.TextBox6.Multiline = True
-        Me.TextBox6.Name = "TextBox6"
-        Me.TextBox6.Size = New System.Drawing.Size(139, 26)
-        Me.TextBox6.TabIndex = 24
+        Me.txtNATIONALITY.Font = New System.Drawing.Font("Microsoft Sans Serif", 9.75!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.txtNATIONALITY.Location = New System.Drawing.Point(915, 207)
+        Me.txtNATIONALITY.Multiline = True
+        Me.txtNATIONALITY.Name = "txtNATIONALITY"
+        Me.txtNATIONALITY.Size = New System.Drawing.Size(139, 26)
+        Me.txtNATIONALITY.TabIndex = 24
         '
         'Label13
         '
@@ -315,32 +327,32 @@ Partial Class Form1
         Me.Label14.TabIndex = 26
         Me.Label14.Text = "Contact Details"
         '
-        'TextBox7
+        'txtEMAILADD
         '
-        Me.TextBox7.Font = New System.Drawing.Font("Microsoft Sans Serif", 9.75!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.TextBox7.Location = New System.Drawing.Point(48, 312)
-        Me.TextBox7.Multiline = True
-        Me.TextBox7.Name = "TextBox7"
-        Me.TextBox7.Size = New System.Drawing.Size(280, 24)
-        Me.TextBox7.TabIndex = 27
+        Me.txtEMAILADD.Font = New System.Drawing.Font("Microsoft Sans Serif", 9.75!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.txtEMAILADD.Location = New System.Drawing.Point(48, 312)
+        Me.txtEMAILADD.Multiline = True
+        Me.txtEMAILADD.Name = "txtEMAILADD"
+        Me.txtEMAILADD.Size = New System.Drawing.Size(280, 24)
+        Me.txtEMAILADD.TabIndex = 27
         '
-        'TextBox8
+        'txtCONTACT
         '
-        Me.TextBox8.Font = New System.Drawing.Font("Microsoft Sans Serif", 9.75!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.TextBox8.Location = New System.Drawing.Point(348, 310)
-        Me.TextBox8.Multiline = True
-        Me.TextBox8.Name = "TextBox8"
-        Me.TextBox8.Size = New System.Drawing.Size(221, 26)
-        Me.TextBox8.TabIndex = 28
+        Me.txtCONTACT.Font = New System.Drawing.Font("Microsoft Sans Serif", 9.75!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.txtCONTACT.Location = New System.Drawing.Point(348, 310)
+        Me.txtCONTACT.Multiline = True
+        Me.txtCONTACT.Name = "txtCONTACT"
+        Me.txtCONTACT.Size = New System.Drawing.Size(221, 26)
+        Me.txtCONTACT.TabIndex = 28
         '
-        'TextBox9
+        'txtTELEPHONE
         '
-        Me.TextBox9.Font = New System.Drawing.Font("Microsoft Sans Serif", 9.75!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.TextBox9.Location = New System.Drawing.Point(595, 310)
-        Me.TextBox9.Multiline = True
-        Me.TextBox9.Name = "TextBox9"
-        Me.TextBox9.Size = New System.Drawing.Size(185, 24)
-        Me.TextBox9.TabIndex = 29
+        Me.txtTELEPHONE.Font = New System.Drawing.Font("Microsoft Sans Serif", 9.75!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.txtTELEPHONE.Location = New System.Drawing.Point(595, 310)
+        Me.txtTELEPHONE.Multiline = True
+        Me.txtTELEPHONE.Name = "txtTELEPHONE"
+        Me.txtTELEPHONE.Size = New System.Drawing.Size(185, 24)
+        Me.txtTELEPHONE.TabIndex = 29
         '
         'Label15
         '
@@ -382,38 +394,38 @@ Partial Class Form1
         Me.Label18.TabIndex = 33
         Me.Label18.Text = "Address"
         '
-        'RichTextBox1
+        'rtbADDRESS
         '
-        Me.RichTextBox1.Font = New System.Drawing.Font("Microsoft Sans Serif", 12.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.RichTextBox1.Location = New System.Drawing.Point(53, 396)
-        Me.RichTextBox1.Name = "RichTextBox1"
-        Me.RichTextBox1.Size = New System.Drawing.Size(987, 42)
-        Me.RichTextBox1.TabIndex = 34
-        Me.RichTextBox1.Text = ""
+        Me.rtbADDRESS.Font = New System.Drawing.Font("Microsoft Sans Serif", 12.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.rtbADDRESS.Location = New System.Drawing.Point(53, 396)
+        Me.rtbADDRESS.Name = "rtbADDRESS"
+        Me.rtbADDRESS.Size = New System.Drawing.Size(987, 42)
+        Me.rtbADDRESS.TabIndex = 34
+        Me.rtbADDRESS.Text = ""
         '
-        'Button1
+        'btnCLEAR
         '
-        Me.Button1.BackColor = System.Drawing.Color.DarkRed
-        Me.Button1.Font = New System.Drawing.Font("Microsoft Sans Serif", 9.75!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.Button1.ForeColor = System.Drawing.Color.White
-        Me.Button1.Location = New System.Drawing.Point(35, 643)
-        Me.Button1.Name = "Button1"
-        Me.Button1.Size = New System.Drawing.Size(149, 38)
-        Me.Button1.TabIndex = 35
-        Me.Button1.Text = "CLEAR"
-        Me.Button1.UseVisualStyleBackColor = False
+        Me.btnCLEAR.BackColor = System.Drawing.Color.DarkRed
+        Me.btnCLEAR.Font = New System.Drawing.Font("Microsoft Sans Serif", 9.75!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.btnCLEAR.ForeColor = System.Drawing.Color.White
+        Me.btnCLEAR.Location = New System.Drawing.Point(35, 643)
+        Me.btnCLEAR.Name = "btnCLEAR"
+        Me.btnCLEAR.Size = New System.Drawing.Size(149, 38)
+        Me.btnCLEAR.TabIndex = 35
+        Me.btnCLEAR.Text = "CLEAR"
+        Me.btnCLEAR.UseVisualStyleBackColor = False
         '
-        'Button2
+        'btnSUBMIT
         '
-        Me.Button2.BackColor = System.Drawing.Color.LimeGreen
-        Me.Button2.Font = New System.Drawing.Font("Microsoft Sans Serif", 9.75!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.Button2.ForeColor = System.Drawing.Color.White
-        Me.Button2.Location = New System.Drawing.Point(905, 647)
-        Me.Button2.Name = "Button2"
-        Me.Button2.Size = New System.Drawing.Size(149, 38)
-        Me.Button2.TabIndex = 36
-        Me.Button2.Text = "SUBMIT"
-        Me.Button2.UseVisualStyleBackColor = False
+        Me.btnSUBMIT.BackColor = System.Drawing.Color.LimeGreen
+        Me.btnSUBMIT.Font = New System.Drawing.Font("Microsoft Sans Serif", 9.75!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.btnSUBMIT.ForeColor = System.Drawing.Color.White
+        Me.btnSUBMIT.Location = New System.Drawing.Point(905, 647)
+        Me.btnSUBMIT.Name = "btnSUBMIT"
+        Me.btnSUBMIT.Size = New System.Drawing.Size(149, 38)
+        Me.btnSUBMIT.TabIndex = 36
+        Me.btnSUBMIT.Text = "SUBMIT"
+        Me.btnSUBMIT.UseVisualStyleBackColor = False
         '
         'Label19
         '
@@ -425,28 +437,149 @@ Partial Class Form1
         Me.Label19.TabIndex = 37
         Me.Label19.Text = "TERMS AND CONDITIONS"
         '
-        'CheckBox1
+        'cbCONDI1
         '
-        Me.CheckBox1.AutoSize = True
-        Me.CheckBox1.Font = New System.Drawing.Font("Segoe UI Semibold", 12.0!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.CheckBox1.Location = New System.Drawing.Point(205, 503)
-        Me.CheckBox1.Name = "CheckBox1"
-        Me.CheckBox1.Size = New System.Drawing.Size(467, 25)
-        Me.CheckBox1.TabIndex = 38
-        Me.CheckBox1.Text = "I confirm that the information I provided is true and correct."
-        Me.CheckBox1.UseVisualStyleBackColor = True
+        Me.cbCONDI1.AutoSize = True
+        Me.cbCONDI1.Font = New System.Drawing.Font("Segoe UI Semibold", 12.0!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.cbCONDI1.Location = New System.Drawing.Point(205, 503)
+        Me.cbCONDI1.Name = "cbCONDI1"
+        Me.cbCONDI1.Size = New System.Drawing.Size(467, 25)
+        Me.cbCONDI1.TabIndex = 38
+        Me.cbCONDI1.Text = "I confirm that the information I provided is true and correct."
+        Me.cbCONDI1.UseVisualStyleBackColor = True
         '
-        'CheckBox2
+        'cbCONDI2
         '
-        Me.CheckBox2.AutoSize = True
-        Me.CheckBox2.Font = New System.Drawing.Font("Segoe UI Semibold", 12.0!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.CheckBox2.Location = New System.Drawing.Point(205, 534)
-        Me.CheckBox2.Name = "CheckBox2"
-        Me.CheckBox2.Size = New System.Drawing.Size(754, 25)
-        Me.CheckBox2.TabIndex = 39
-        Me.CheckBox2.Text = "I consent to the school collecting and storing my data under the Philippine Data " &
+        Me.cbCONDI2.AutoSize = True
+        Me.cbCONDI2.Font = New System.Drawing.Font("Segoe UI Semibold", 12.0!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.cbCONDI2.Location = New System.Drawing.Point(205, 534)
+        Me.cbCONDI2.Name = "cbCONDI2"
+        Me.cbCONDI2.Size = New System.Drawing.Size(754, 25)
+        Me.cbCONDI2.TabIndex = 39
+        Me.cbCONDI2.Text = "I consent to the school collecting and storing my data under the Philippine Data " &
     "Privacy Act of 2012."
-        Me.CheckBox2.UseVisualStyleBackColor = True
+        Me.cbCONDI2.UseVisualStyleBackColor = True
+        '
+        'Label20
+        '
+        Me.Label20.AutoSize = True
+        Me.Label20.Font = New System.Drawing.Font("Microsoft Sans Serif", 12.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.Label20.ForeColor = System.Drawing.Color.DarkRed
+        Me.Label20.Location = New System.Drawing.Point(123, 118)
+        Me.Label20.Name = "Label20"
+        Me.Label20.Size = New System.Drawing.Size(15, 20)
+        Me.Label20.TabIndex = 40
+        Me.Label20.Text = "*"
+        '
+        'Label21
+        '
+        Me.Label21.AutoSize = True
+        Me.Label21.Font = New System.Drawing.Font("Microsoft Sans Serif", 12.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.Label21.ForeColor = System.Drawing.Color.DarkRed
+        Me.Label21.Location = New System.Drawing.Point(955, 120)
+        Me.Label21.Name = "Label21"
+        Me.Label21.Size = New System.Drawing.Size(15, 20)
+        Me.Label21.TabIndex = 41
+        Me.Label21.Text = "*"
+        '
+        'Label22
+        '
+        Me.Label22.AutoSize = True
+        Me.Label22.Font = New System.Drawing.Font("Microsoft Sans Serif", 12.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.Label22.ForeColor = System.Drawing.Color.DarkRed
+        Me.Label22.Location = New System.Drawing.Point(134, 183)
+        Me.Label22.Name = "Label22"
+        Me.Label22.Size = New System.Drawing.Size(15, 20)
+        Me.Label22.TabIndex = 42
+        Me.Label22.Text = "*"
+        '
+        'Label23
+        '
+        Me.Label23.AutoSize = True
+        Me.Label23.Font = New System.Drawing.Font("Microsoft Sans Serif", 12.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.Label23.ForeColor = System.Drawing.Color.DarkRed
+        Me.Label23.Location = New System.Drawing.Point(425, 117)
+        Me.Label23.Name = "Label23"
+        Me.Label23.Size = New System.Drawing.Size(15, 20)
+        Me.Label23.TabIndex = 43
+        Me.Label23.Text = "*"
+        '
+        'Label24
+        '
+        Me.Label24.AutoSize = True
+        Me.Label24.Font = New System.Drawing.Font("Microsoft Sans Serif", 12.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.Label24.ForeColor = System.Drawing.Color.DarkRed
+        Me.Label24.Location = New System.Drawing.Point(413, 180)
+        Me.Label24.Name = "Label24"
+        Me.Label24.Size = New System.Drawing.Size(15, 20)
+        Me.Label24.TabIndex = 44
+        Me.Label24.Text = "*"
+        '
+        'Label25
+        '
+        Me.Label25.AutoSize = True
+        Me.Label25.Font = New System.Drawing.Font("Microsoft Sans Serif", 12.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.Label25.ForeColor = System.Drawing.Color.DarkRed
+        Me.Label25.Location = New System.Drawing.Point(846, 184)
+        Me.Label25.Name = "Label25"
+        Me.Label25.Size = New System.Drawing.Size(15, 20)
+        Me.Label25.TabIndex = 45
+        Me.Label25.Text = "*"
+        '
+        'Label26
+        '
+        Me.Label26.AutoSize = True
+        Me.Label26.Font = New System.Drawing.Font("Microsoft Sans Serif", 12.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.Label26.ForeColor = System.Drawing.Color.DarkRed
+        Me.Label26.Location = New System.Drawing.Point(986, 183)
+        Me.Label26.Name = "Label26"
+        Me.Label26.Size = New System.Drawing.Size(15, 20)
+        Me.Label26.TabIndex = 46
+        Me.Label26.Text = "*"
+        '
+        'Label27
+        '
+        Me.Label27.AutoSize = True
+        Me.Label27.Font = New System.Drawing.Font("Microsoft Sans Serif", 12.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.Label27.ForeColor = System.Drawing.Color.DarkRed
+        Me.Label27.Location = New System.Drawing.Point(468, 286)
+        Me.Label27.Name = "Label27"
+        Me.Label27.Size = New System.Drawing.Size(15, 20)
+        Me.Label27.TabIndex = 47
+        Me.Label27.Text = "*"
+        '
+        'Label28
+        '
+        Me.Label28.AutoSize = True
+        Me.Label28.Font = New System.Drawing.Font("Microsoft Sans Serif", 12.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.Label28.ForeColor = System.Drawing.Color.DarkRed
+        Me.Label28.Location = New System.Drawing.Point(148, 287)
+        Me.Label28.Name = "Label28"
+        Me.Label28.Size = New System.Drawing.Size(15, 20)
+        Me.Label28.TabIndex = 48
+        Me.Label28.Text = "*"
+        '
+        'Label29
+        '
+        Me.Label29.AutoSize = True
+        Me.Label29.Font = New System.Drawing.Font("Microsoft Sans Serif", 12.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.Label29.ForeColor = System.Drawing.Color.DarkRed
+        Me.Label29.Location = New System.Drawing.Point(123, 360)
+        Me.Label29.Name = "Label29"
+        Me.Label29.Size = New System.Drawing.Size(15, 20)
+        Me.Label29.TabIndex = 49
+        Me.Label29.Text = "*"
+        '
+        'Label30
+        '
+        Me.Label30.AutoSize = True
+        Me.Label30.Font = New System.Drawing.Font("Microsoft Sans Serif", 12.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.Label30.ForeColor = System.Drawing.Color.DarkRed
+        Me.Label30.Location = New System.Drawing.Point(683, 462)
+        Me.Label30.Name = "Label30"
+        Me.Label30.Size = New System.Drawing.Size(15, 20)
+        Me.Label30.TabIndex = 50
+        Me.Label30.Text = "*"
         '
         'Form1
         '
@@ -454,44 +587,55 @@ Partial Class Form1
         Me.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font
         Me.BackColor = System.Drawing.SystemColors.InactiveCaption
         Me.ClientSize = New System.Drawing.Size(1079, 686)
-        Me.Controls.Add(Me.CheckBox2)
-        Me.Controls.Add(Me.CheckBox1)
+        Me.Controls.Add(Me.Label30)
+        Me.Controls.Add(Me.Label29)
+        Me.Controls.Add(Me.Label28)
+        Me.Controls.Add(Me.Label27)
+        Me.Controls.Add(Me.Label26)
+        Me.Controls.Add(Me.Label25)
+        Me.Controls.Add(Me.Label24)
+        Me.Controls.Add(Me.Label23)
+        Me.Controls.Add(Me.Label22)
+        Me.Controls.Add(Me.Label21)
+        Me.Controls.Add(Me.Label20)
+        Me.Controls.Add(Me.cbCONDI2)
+        Me.Controls.Add(Me.cbCONDI1)
         Me.Controls.Add(Me.Label19)
-        Me.Controls.Add(Me.Button2)
-        Me.Controls.Add(Me.Button1)
-        Me.Controls.Add(Me.RichTextBox1)
+        Me.Controls.Add(Me.btnSUBMIT)
+        Me.Controls.Add(Me.btnCLEAR)
+        Me.Controls.Add(Me.rtbADDRESS)
         Me.Controls.Add(Me.Label18)
         Me.Controls.Add(Me.Label17)
         Me.Controls.Add(Me.Label16)
         Me.Controls.Add(Me.Label15)
-        Me.Controls.Add(Me.TextBox9)
-        Me.Controls.Add(Me.TextBox8)
-        Me.Controls.Add(Me.TextBox7)
+        Me.Controls.Add(Me.txtTELEPHONE)
+        Me.Controls.Add(Me.txtCONTACT)
+        Me.Controls.Add(Me.txtEMAILADD)
         Me.Controls.Add(Me.Label14)
         Me.Controls.Add(Me.Label13)
-        Me.Controls.Add(Me.TextBox6)
+        Me.Controls.Add(Me.txtNATIONALITY)
         Me.Controls.Add(Me.Label12)
-        Me.Controls.Add(Me.ComboBox1)
+        Me.Controls.Add(Me.cbboCIVIL)
         Me.Controls.Add(Me.Label11)
         Me.Controls.Add(Me.Label10)
-        Me.Controls.Add(Me.DateTimePicker1)
+        Me.Controls.Add(Me.brtDATE)
         Me.Controls.Add(Me.Label9)
         Me.Controls.Add(Me.Label8)
         Me.Controls.Add(Me.Label7)
         Me.Controls.Add(Me.Label6)
-        Me.Controls.Add(Me.RadioButton2)
-        Me.Controls.Add(Me.RadioButton1)
-        Me.Controls.Add(Me.TextBox5)
-        Me.Controls.Add(Me.TextBox4)
-        Me.Controls.Add(Me.ComboBox2)
+        Me.Controls.Add(Me.rbFEMALE)
+        Me.Controls.Add(Me.rbMALE)
+        Me.Controls.Add(Me.txtAGE)
+        Me.Controls.Add(Me.txtPLACE)
+        Me.Controls.Add(Me.cboSUFFIX)
         Me.Controls.Add(Me.Label5)
         Me.Controls.Add(Me.Label4)
         Me.Controls.Add(Me.Label3)
         Me.Controls.Add(Me.Label2)
         Me.Controls.Add(Me.Label1)
-        Me.Controls.Add(Me.TextBox3)
-        Me.Controls.Add(Me.TextBox2)
-        Me.Controls.Add(Me.TextBox1)
+        Me.Controls.Add(Me.txtFN)
+        Me.Controls.Add(Me.txtMI)
+        Me.Controls.Add(Me.txtLN)
         Me.Name = "Form1"
         Me.Text = "I confirm that the information I provided is true and correct."
         Me.ResumeLayout(False)
@@ -500,42 +644,53 @@ Partial Class Form1
     End Sub
 
     Friend WithEvents ContextMenuStrip1 As ContextMenuStrip
-    Friend WithEvents TextBox1 As TextBox
-    Friend WithEvents TextBox2 As TextBox
-    Friend WithEvents TextBox3 As TextBox
+    Friend WithEvents txtLN As TextBox
+    Friend WithEvents txtMI As TextBox
+    Friend WithEvents txtFN As TextBox
     Friend WithEvents Label1 As Label
     Friend WithEvents Label2 As Label
     Friend WithEvents Label3 As Label
     Friend WithEvents Label4 As Label
     Friend WithEvents Label5 As Label
-    Friend WithEvents ComboBox2 As ComboBox
-    Friend WithEvents TextBox4 As TextBox
-    Friend WithEvents TextBox5 As TextBox
-    Friend WithEvents RadioButton1 As RadioButton
-    Friend WithEvents RadioButton2 As RadioButton
+    Friend WithEvents cboSUFFIX As ComboBox
+    Friend WithEvents txtPLACE As TextBox
+    Friend WithEvents txtAGE As TextBox
+    Friend WithEvents rbMALE As RadioButton
+    Friend WithEvents rbFEMALE As RadioButton
     Friend WithEvents Label6 As Label
     Friend WithEvents Label7 As Label
     Friend WithEvents Label8 As Label
     Friend WithEvents Label9 As Label
-    Friend WithEvents DateTimePicker1 As DateTimePicker
+    Friend WithEvents brtDATE As DateTimePicker
     Friend WithEvents Label10 As Label
     Friend WithEvents Label11 As Label
-    Friend WithEvents ComboBox1 As ComboBox
+    Friend WithEvents cbboCIVIL As ComboBox
     Friend WithEvents Label12 As Label
-    Friend WithEvents TextBox6 As TextBox
+    Friend WithEvents txtNATIONALITY As TextBox
     Friend WithEvents Label13 As Label
     Friend WithEvents Label14 As Label
-    Friend WithEvents TextBox7 As TextBox
-    Friend WithEvents TextBox8 As TextBox
-    Friend WithEvents TextBox9 As TextBox
+    Friend WithEvents txtEMAILADD As TextBox
+    Friend WithEvents txtCONTACT As TextBox
+    Friend WithEvents txtTELEPHONE As TextBox
     Friend WithEvents Label15 As Label
     Friend WithEvents Label16 As Label
     Friend WithEvents Label17 As Label
     Friend WithEvents Label18 As Label
-    Friend WithEvents RichTextBox1 As RichTextBox
-    Friend WithEvents Button1 As Button
-    Friend WithEvents Button2 As Button
+    Friend WithEvents rtbADDRESS As RichTextBox
+    Friend WithEvents btnCLEAR As Button
+    Friend WithEvents btnSUBMIT As Button
     Friend WithEvents Label19 As Label
-    Friend WithEvents CheckBox1 As CheckBox
-    Friend WithEvents CheckBox2 As CheckBox
+    Friend WithEvents cbCONDI1 As CheckBox
+    Friend WithEvents cbCONDI2 As CheckBox
+    Friend WithEvents Label20 As Label
+    Friend WithEvents Label21 As Label
+    Friend WithEvents Label22 As Label
+    Friend WithEvents Label23 As Label
+    Friend WithEvents Label24 As Label
+    Friend WithEvents Label25 As Label
+    Friend WithEvents Label26 As Label
+    Friend WithEvents Label27 As Label
+    Friend WithEvents Label28 As Label
+    Friend WithEvents Label29 As Label
+    Friend WithEvents Label30 As Label
 End Class
