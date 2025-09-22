@@ -637,6 +637,7 @@ Partial Class Form1
         Me.Controls.Add(Me.txtMI)
         Me.Controls.Add(Me.txtLN)
         Me.Name = "Form1"
+        Me.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen
         Me.Text = "I confirm that the information I provided is true and correct."
         Me.ResumeLayout(False)
         Me.PerformLayout()
