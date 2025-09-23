@@ -1,9 +1,9 @@
-﻿<Global.Microsoft.VisualBasic.CompilerServices.DesignerGenerated()> _
+﻿<Global.Microsoft.VisualBasic.CompilerServices.DesignerGenerated()>
 Partial Class Form1
     Inherits System.Windows.Forms.Form
 
     'Form overrides dispose to clean up the component list.
-    <System.Diagnostics.DebuggerNonUserCode()> _
+    <System.Diagnostics.DebuggerNonUserCode()>
     Protected Overrides Sub Dispose(ByVal disposing As Boolean)
         Try
             If disposing AndAlso components IsNot Nothing Then
@@ -20,7 +20,7 @@ Partial Class Form1
     'NOTE: The following procedure is required by the Windows Form Designer
     'It can be modified using the Windows Form Designer.  
     'Do not modify it using the code editor.
-    <System.Diagnostics.DebuggerStepThrough()> _
+    <System.Diagnostics.DebuggerStepThrough()>
     Private Sub InitializeComponent()
         Me.components = New System.ComponentModel.Container()
         Me.ContextMenuStrip1 = New System.Windows.Forms.ContextMenuStrip(Me.components)
@@ -41,7 +41,6 @@ Partial Class Form1
         Me.Label7 = New System.Windows.Forms.Label()
         Me.Label8 = New System.Windows.Forms.Label()
         Me.Label9 = New System.Windows.Forms.Label()
-        Me.brtDATE = New System.Windows.Forms.DateTimePicker()
         Me.Label10 = New System.Windows.Forms.Label()
         Me.Label11 = New System.Windows.Forms.Label()
         Me.cbboCIVIL = New System.Windows.Forms.ComboBox()
@@ -74,6 +73,7 @@ Partial Class Form1
         Me.Label29 = New System.Windows.Forms.Label()
         Me.Label30 = New System.Windows.Forms.Label()
         Me.viewBTN = New System.Windows.Forms.Button()
+        Me.brtDATE = New System.Windows.Forms.DateTimePicker()
         Me.SuspendLayout()
         '
         'ContextMenuStrip1
@@ -269,17 +269,6 @@ Partial Class Form1
         Me.Label9.Name = "Label9"
         Me.Label9.Size = New System.Drawing.Size(0, 24)
         Me.Label9.TabIndex = 18
-        '
-        'brtDATE
-        '
-        Me.brtDATE.CustomFormat = ""
-        Me.brtDATE.Font = New System.Drawing.Font("Microsoft Sans Serif", 11.25!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.brtDATE.Location = New System.Drawing.Point(464, 254)
-        Me.brtDATE.Margin = New System.Windows.Forms.Padding(4)
-        Me.brtDATE.Name = "brtDATE"
-        Me.brtDATE.Size = New System.Drawing.Size(357, 29)
-        Me.brtDATE.TabIndex = 19
-        Me.brtDATE.Value = New Date(2025, 9, 23, 0, 0, 0, 0)
         '
         'Label10
         '
@@ -649,12 +638,21 @@ Partial Class Form1
         Me.viewBTN.Text = "VIEW"
         Me.viewBTN.UseVisualStyleBackColor = False
         '
+        'brtDATE
+        '
+        Me.brtDATE.Font = New System.Drawing.Font("Microsoft Sans Serif", 11.25!)
+        Me.brtDATE.Location = New System.Drawing.Point(464, 251)
+        Me.brtDATE.Name = "brtDATE"
+        Me.brtDATE.Size = New System.Drawing.Size(357, 29)
+        Me.brtDATE.TabIndex = 52
+        '
         'Form1
         '
         Me.AutoScaleDimensions = New System.Drawing.SizeF(8.0!, 16.0!)
         Me.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font
         Me.BackColor = System.Drawing.SystemColors.InactiveCaption
         Me.ClientSize = New System.Drawing.Size(1439, 844)
+        Me.Controls.Add(Me.brtDATE)
         Me.Controls.Add(Me.viewBTN)
         Me.Controls.Add(Me.Label30)
         Me.Controls.Add(Me.Label29)
@@ -687,7 +685,6 @@ Partial Class Form1
         Me.Controls.Add(Me.cbboCIVIL)
         Me.Controls.Add(Me.Label11)
         Me.Controls.Add(Me.Label10)
-        Me.Controls.Add(Me.brtDATE)
         Me.Controls.Add(Me.Label9)
         Me.Controls.Add(Me.Label8)
         Me.Controls.Add(Me.Label7)
@@ -732,7 +729,6 @@ Partial Class Form1
     Friend WithEvents Label7 As Label
     Friend WithEvents Label8 As Label
     Friend WithEvents Label9 As Label
-    Friend WithEvents brtDATE As DateTimePicker
     Friend WithEvents Label10 As Label
     Friend WithEvents Label11 As Label
     Friend WithEvents cbboCIVIL As ComboBox
@@ -765,4 +761,5 @@ Partial Class Form1
     Friend WithEvents Label29 As Label
     Friend WithEvents Label30 As Label
     Friend WithEvents viewBTN As Button
+    Friend WithEvents brtDATE As DateTimePicker
 End Class

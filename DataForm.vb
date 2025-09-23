@@ -46,6 +46,11 @@ Public Class DataForm
     End Sub
 
     Private Sub updBTN_Click(sender As Object, e As EventArgs) Handles updBTN.Click
+        If dgvRecords.CurrentRow Is Nothing OrElse dgvRecords.CurrentRow.IsNewRow Then
+            MessageBox.Show("No record selected to update.", "Error", MessageBoxButtons.OK, MessageBoxIcon.Warning)
+            Exit Sub
+        End If
+
         If dgvRecords.SelectedRows.Count = 0 Then
             MessageBox.Show("Please select a record to update.")
             Exit Sub
@@ -60,6 +65,11 @@ Public Class DataForm
     End Sub
 
     Private Sub deleteBTN_Click(sender As Object, e As EventArgs) Handles deleteBTN.Click
+        If dgvRecords.CurrentRow Is Nothing OrElse dgvRecords.CurrentRow.IsNewRow Then
+            MessageBox.Show("No record selected to delete.", "Error", MessageBoxButtons.OK, MessageBoxIcon.Warning)
+            Exit Sub
+        End If
+
         If dgvRecords.SelectedRows.Count = 0 Then
             MessageBox.Show("Please select a record to delete.")
             Exit Sub
@@ -83,4 +93,7 @@ Public Class DataForm
             End Try
         End If
     End Sub
+
+
+
 End Class

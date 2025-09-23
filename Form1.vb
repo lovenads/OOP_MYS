@@ -28,7 +28,6 @@ Public Class Form1
                 cboSUFFIX.Text = reader("suffix").ToString()
                 If reader("gender").ToString() = "Male" Then rbMALE.Checked = True Else rbFEMALE.Checked = True
                 txtPLACE.Text = reader("place_of_birth").ToString()
-                brtDATE.Value = Convert.ToDateTime(reader("birth_date"))
                 txtAGE.Text = reader("age").ToString()
                 cbboCIVIL.Text = reader("civil_status").ToString()
                 txtNATIONALITY.Text = reader("nationality").ToString()
@@ -53,7 +52,7 @@ Public Class Form1
         Dim namePattern As String = "^[A-Za-z\s]+$"
         Dim initialPattern As String = "^[A-Z]$"
         Dim emailPattern As String = "^[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}$"
-        Dim numberPattern As String = "^\d{11}$"
+        Dim numberPattern As String = "^(?:(?:\+63|0)9\d{9}|(?:\(?\d{2,4}\)?[- ]?)?\d{7})$"
         Dim addressPattern As String = "^[A-Za-z0-9\s,.-]+$"
         Dim agePattern As String = "^[0-9]+$"
 
@@ -69,10 +68,14 @@ Public Class Form1
             Return False
         End If
 
-        If Not String.IsNullOrWhiteSpace(txtMI.Text) AndAlso Not Regex.IsMatch(txtMI.Text, initialPattern) Then
-            MessageBox.Show("Middle Initial must be a single uppercase letter.", "Validation Error", MessageBoxButtons.OK, MessageBoxIcon.Warning)
-            txtMI.Focus()
-            Return False
+        Dim middleInitialInputs = txtMI.Text.Trim()
+
+        If middleInitialInputs <> "" Then
+            If Not String.IsNullOrWhiteSpace(txtMI.Text) AndAlso Not Regex.IsMatch(txtMI.Text, initialPattern) Then
+                MessageBox.Show("Middle Initial must be a single uppercase letter.", "Validation Error", MessageBoxButtons.OK, MessageBoxIcon.Warning)
+                txtMI.Focus()
+                Return False
+            End If
         End If
 
         If String.IsNullOrWhiteSpace(txtAGE.Text) OrElse Not Regex.IsMatch(txtAGE.Text, agePattern) Then
@@ -108,13 +111,13 @@ Public Class Form1
         End If
 
         If Not String.IsNullOrWhiteSpace(txtCONTACT.Text) AndAlso Not Regex.IsMatch(txtCONTACT.Text, numberPattern) Then
-            MessageBox.Show("Contact Number must be 7–15 digits only.", "Validation Error", MessageBoxButtons.OK, MessageBoxIcon.Warning)
+            MessageBox.Show("Contact Number must start from +63 or 09 with 11 digits only.", "Validation Error", MessageBoxButtons.OK, MessageBoxIcon.Warning)
             txtCONTACT.Focus()
             Return False
         End If
 
         If Not String.IsNullOrWhiteSpace(txtTELEPHONE.Text) AndAlso Not Regex.IsMatch(txtTELEPHONE.Text, numberPattern) Then
-            MessageBox.Show("Telephone must be 7–15 digits only.", "Validation Error", MessageBoxButtons.OK, MessageBoxIcon.Warning)
+            MessageBox.Show("Telephone must be 2-4 digits for area code and 7 digits for subscriber number.", "Validation Error", MessageBoxButtons.OK, MessageBoxIcon.Warning)
             txtTELEPHONE.Focus()
             Return False
         End If
@@ -138,22 +141,35 @@ Public Class Form1
         rbFEMALE.Checked = False
         cbboCIVIL.SelectedIndex = -1
         txtPLACE.Clear()
-        brtDATE.Value = Date.Now
         txtAGE.Clear()
         txtNATIONALITY.Clear()
         txtEMAILADD.Clear()
         txtCONTACT.Clear()
         txtTELEPHONE.Clear()
         rtbADDRESS.Clear()
-
     End Sub
 
     Private Sub btnSUBMIT_Click(sender As Object, e As EventArgs) Handles btnSUBMIT.Click
-        If Not validateInputs() Then
+        Dim birthDate As Date = brtDATE.Value
+        Dim today As Date = Date.Today
+
+        If birthDate >= today Then
+            MessageBox.Show("Birth Date cannot be today or a future date.", "Validation Error", MessageBoxButtons.OK, MessageBoxIcon.Warning)
+            brtDATE.Focus()
             Exit Sub
         End If
 
-        If MessageBox.Show("Are you sure you want to submit this record?",
+        If birthDate.Year < 1900 Then
+            MessageBox.Show("Birth Date is too old to be valid.", "Validation Error", MessageBoxButtons.OK, MessageBoxIcon.Warning)
+            brtDATE.Focus()
+            Exit Sub
+        End If
+
+        If Not validateInputs() Then
+                Exit Sub
+            End If
+
+            If MessageBox.Show("Are you sure you want to submit this record?",
                        "Confirm Submission",
                        MessageBoxButtons.YesNo,
                        MessageBoxIcon.Question) = DialogResult.No Then
@@ -203,8 +219,15 @@ Public Class Form1
     End Sub
 
     Private Sub Form1_Load(sender As Object, e As EventArgs) Handles MyBase.Load
-        btnSUBMIT.Enabled = False
-        btnSUBMIT.BackColor = Color.Gray
+        brtDATE.MaxDate = Date.Today.AddDays(-1)
+
+        If recordId <> 0 Then
+            btnSUBMIT.Enabled = True
+            btnSUBMIT.BackColor = Color.Green
+        Else
+            btnSUBMIT.Enabled = False
+            btnSUBMIT.BackColor = Color.Gray
+        End If
     End Sub
 
     Private Sub CheckRequiredFields()
@@ -230,9 +253,7 @@ Public Class Form1
         Return age
     End Function
 
-    Private Sub brtDATE_ValueChanged(sender As Object, e As EventArgs) Handles brtDATE.ValueChanged
-        brtDATE.Format = DateTimePickerFormat.Custom
-        brtDATE.CustomFormat = "MM-dd-yyyy"
+    Private Sub brtDATE_ValueChanged(sender As Object, e As EventArgs)
         txtAGE.Text = CalculateAge(brtDATE.Value).ToString()
     End Sub
 
@@ -277,5 +298,9 @@ Public Class Form1
 
     Private Sub rtbADDRESS_TextChanged(sender As Object, e As EventArgs) Handles rtbADDRESS.TextChanged
         CheckRequiredFields()
+    End Sub
+
+    Private Sub brtDATE_ValueChanged_1(sender As Object, e As EventArgs) Handles brtDATE.ValueChanged
+        txtAGE.Text = CalculateAge(brtDATE.Value).ToString()
     End Sub
 End Class
