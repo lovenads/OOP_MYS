@@ -73,10 +73,12 @@ Partial Class Form1
         Me.Label28 = New System.Windows.Forms.Label()
         Me.Label29 = New System.Windows.Forms.Label()
         Me.Label30 = New System.Windows.Forms.Label()
+        Me.viewBTN = New System.Windows.Forms.Button()
         Me.SuspendLayout()
         '
         'ContextMenuStrip1
         '
+        Me.ContextMenuStrip1.ImageScalingSize = New System.Drawing.Size(20, 20)
         Me.ContextMenuStrip1.Name = "ContextMenuStrip1"
         Me.ContextMenuStrip1.Size = New System.Drawing.Size(61, 4)
         '
@@ -84,37 +86,41 @@ Partial Class Form1
         '
         Me.txtLN.BackColor = System.Drawing.SystemColors.Window
         Me.txtLN.Font = New System.Drawing.Font("Microsoft Sans Serif", 12.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.txtLN.Location = New System.Drawing.Point(45, 143)
+        Me.txtLN.Location = New System.Drawing.Point(60, 176)
+        Me.txtLN.Margin = New System.Windows.Forms.Padding(4)
         Me.txtLN.Multiline = True
         Me.txtLN.Name = "txtLN"
-        Me.txtLN.Size = New System.Drawing.Size(280, 24)
+        Me.txtLN.Size = New System.Drawing.Size(372, 29)
         Me.txtLN.TabIndex = 0
         '
         'txtMI
         '
         Me.txtMI.Font = New System.Drawing.Font("Microsoft Sans Serif", 9.75!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.txtMI.Location = New System.Drawing.Point(656, 145)
+        Me.txtMI.Location = New System.Drawing.Point(875, 178)
+        Me.txtMI.Margin = New System.Windows.Forms.Padding(4)
         Me.txtMI.Multiline = True
         Me.txtMI.Name = "txtMI"
-        Me.txtMI.Size = New System.Drawing.Size(80, 25)
+        Me.txtMI.Size = New System.Drawing.Size(105, 30)
         Me.txtMI.TabIndex = 2
         '
         'txtFN
         '
         Me.txtFN.Font = New System.Drawing.Font("Microsoft Sans Serif", 9.75!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.txtFN.Location = New System.Drawing.Point(348, 143)
+        Me.txtFN.Location = New System.Drawing.Point(464, 176)
+        Me.txtFN.Margin = New System.Windows.Forms.Padding(4)
         Me.txtFN.Multiline = True
         Me.txtFN.Name = "txtFN"
-        Me.txtFN.Size = New System.Drawing.Size(280, 25)
+        Me.txtFN.Size = New System.Drawing.Size(372, 30)
         Me.txtFN.TabIndex = 3
         '
         'Label1
         '
         Me.Label1.AutoSize = True
         Me.Label1.Font = New System.Drawing.Font("Microsoft Sans Serif", 18.0!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.Label1.Location = New System.Drawing.Point(298, 24)
+        Me.Label1.Location = New System.Drawing.Point(397, 30)
+        Me.Label1.Margin = New System.Windows.Forms.Padding(4, 0, 4, 0)
         Me.Label1.Name = "Label1"
-        Me.Label1.Size = New System.Drawing.Size(495, 29)
+        Me.Label1.Size = New System.Drawing.Size(608, 36)
         Me.Label1.TabIndex = 4
         Me.Label1.Text = "INFORMATION MANAGEMENT SYSTEM"
         '
@@ -122,9 +128,10 @@ Partial Class Form1
         '
         Me.Label2.AutoSize = True
         Me.Label2.Font = New System.Drawing.Font("Microsoft Sans Serif", 14.25!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.Label2.Location = New System.Drawing.Point(41, 87)
+        Me.Label2.Location = New System.Drawing.Point(55, 107)
+        Me.Label2.Margin = New System.Windows.Forms.Padding(4, 0, 4, 0)
         Me.Label2.Name = "Label2"
-        Me.Label2.Size = New System.Drawing.Size(160, 24)
+        Me.Label2.Size = New System.Drawing.Size(205, 29)
         Me.Label2.TabIndex = 5
         Me.Label2.Text = "Personal Details"
         '
@@ -132,9 +139,10 @@ Partial Class Form1
         '
         Me.Label3.AutoSize = True
         Me.Label3.Font = New System.Drawing.Font("Microsoft Sans Serif", 11.25!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.Label3.Location = New System.Drawing.Point(45, 121)
+        Me.Label3.Location = New System.Drawing.Point(60, 149)
+        Me.Label3.Margin = New System.Windows.Forms.Padding(4, 0, 4, 0)
         Me.Label3.Name = "Label3"
-        Me.Label3.Size = New System.Drawing.Size(80, 18)
+        Me.Label3.Size = New System.Drawing.Size(99, 24)
         Me.Label3.TabIndex = 6
         Me.Label3.Text = "Last Name"
         '
@@ -142,9 +150,10 @@ Partial Class Form1
         '
         Me.Label4.AutoSize = True
         Me.Label4.Font = New System.Drawing.Font("Microsoft Sans Serif", 11.25!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.Label4.Location = New System.Drawing.Point(345, 119)
+        Me.Label4.Location = New System.Drawing.Point(460, 146)
+        Me.Label4.Margin = New System.Windows.Forms.Padding(4, 0, 4, 0)
         Me.Label4.Name = "Label4"
-        Me.Label4.Size = New System.Drawing.Size(81, 18)
+        Me.Label4.Size = New System.Drawing.Size(101, 24)
         Me.Label4.TabIndex = 7
         Me.Label4.Text = "First Name"
         '
@@ -152,9 +161,10 @@ Partial Class Form1
         '
         Me.Label5.AutoSize = True
         Me.Label5.Font = New System.Drawing.Font("Microsoft Sans Serif", 11.25!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.Label5.Location = New System.Drawing.Point(659, 121)
+        Me.Label5.Location = New System.Drawing.Point(879, 149)
+        Me.Label5.Margin = New System.Windows.Forms.Padding(4, 0, 4, 0)
         Me.Label5.Name = "Label5"
-        Me.Label5.Size = New System.Drawing.Size(28, 18)
+        Me.Label5.Size = New System.Drawing.Size(35, 24)
         Me.Label5.TabIndex = 8
         Me.Label5.Text = "M.I"
         '
@@ -164,37 +174,41 @@ Partial Class Form1
         Me.cboSUFFIX.FlatStyle = System.Windows.Forms.FlatStyle.Flat
         Me.cboSUFFIX.Font = New System.Drawing.Font("Microsoft Sans Serif", 9.75!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
         Me.cboSUFFIX.FormattingEnabled = True
-        Me.cboSUFFIX.Items.AddRange(New Object() {"100"})
-        Me.cboSUFFIX.Location = New System.Drawing.Point(769, 146)
+        Me.cboSUFFIX.Items.AddRange(New Object() {"Jr.", "Sr.", "II", "III", "IV", "V"})
+        Me.cboSUFFIX.Location = New System.Drawing.Point(1025, 180)
+        Me.cboSUFFIX.Margin = New System.Windows.Forms.Padding(4)
         Me.cboSUFFIX.Name = "cboSUFFIX"
-        Me.cboSUFFIX.Size = New System.Drawing.Size(92, 24)
+        Me.cboSUFFIX.Size = New System.Drawing.Size(121, 28)
         Me.cboSUFFIX.TabIndex = 10
         '
         'txtPLACE
         '
         Me.txtPLACE.Font = New System.Drawing.Font("Microsoft Sans Serif", 9.75!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.txtPLACE.Location = New System.Drawing.Point(45, 205)
+        Me.txtPLACE.Location = New System.Drawing.Point(60, 252)
+        Me.txtPLACE.Margin = New System.Windows.Forms.Padding(4)
         Me.txtPLACE.Multiline = True
         Me.txtPLACE.Name = "txtPLACE"
-        Me.txtPLACE.Size = New System.Drawing.Size(280, 24)
+        Me.txtPLACE.Size = New System.Drawing.Size(372, 29)
         Me.txtPLACE.TabIndex = 11
         '
         'txtAGE
         '
         Me.txtAGE.Font = New System.Drawing.Font("Microsoft Sans Serif", 9.75!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.txtAGE.Location = New System.Drawing.Point(656, 207)
+        Me.txtAGE.Location = New System.Drawing.Point(875, 255)
+        Me.txtAGE.Margin = New System.Windows.Forms.Padding(4)
         Me.txtAGE.Multiline = True
         Me.txtAGE.Name = "txtAGE"
-        Me.txtAGE.Size = New System.Drawing.Size(80, 24)
+        Me.txtAGE.Size = New System.Drawing.Size(105, 29)
         Me.txtAGE.TabIndex = 12
         '
         'rbMALE
         '
         Me.rbMALE.AutoSize = True
         Me.rbMALE.Font = New System.Drawing.Font("Microsoft Sans Serif", 11.25!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.rbMALE.Location = New System.Drawing.Point(901, 148)
+        Me.rbMALE.Location = New System.Drawing.Point(1201, 182)
+        Me.rbMALE.Margin = New System.Windows.Forms.Padding(4)
         Me.rbMALE.Name = "rbMALE"
-        Me.rbMALE.Size = New System.Drawing.Size(58, 22)
+        Me.rbMALE.Size = New System.Drawing.Size(72, 28)
         Me.rbMALE.TabIndex = 13
         Me.rbMALE.TabStop = True
         Me.rbMALE.Text = "Male"
@@ -204,9 +218,10 @@ Partial Class Form1
         '
         Me.rbFEMALE.AutoSize = True
         Me.rbFEMALE.Font = New System.Drawing.Font("Microsoft Sans Serif", 11.25!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.rbFEMALE.Location = New System.Drawing.Point(965, 148)
+        Me.rbFEMALE.Location = New System.Drawing.Point(1287, 182)
+        Me.rbFEMALE.Margin = New System.Windows.Forms.Padding(4)
         Me.rbFEMALE.Name = "rbFEMALE"
-        Me.rbFEMALE.Size = New System.Drawing.Size(75, 22)
+        Me.rbFEMALE.Size = New System.Drawing.Size(95, 28)
         Me.rbFEMALE.TabIndex = 14
         Me.rbFEMALE.TabStop = True
         Me.rbFEMALE.Text = "Female"
@@ -216,9 +231,10 @@ Partial Class Form1
         '
         Me.Label6.AutoSize = True
         Me.Label6.Font = New System.Drawing.Font("Microsoft Sans Serif", 11.25!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.Label6.Location = New System.Drawing.Point(900, 121)
+        Me.Label6.Location = New System.Drawing.Point(1200, 149)
+        Me.Label6.Margin = New System.Windows.Forms.Padding(4, 0, 4, 0)
         Me.Label6.Name = "Label6"
-        Me.Label6.Size = New System.Drawing.Size(57, 18)
+        Me.Label6.Size = New System.Drawing.Size(74, 24)
         Me.Label6.TabIndex = 15
         Me.Label6.Text = "Gender"
         '
@@ -226,9 +242,10 @@ Partial Class Form1
         '
         Me.Label7.AutoSize = True
         Me.Label7.Font = New System.Drawing.Font("Microsoft Sans Serif", 11.25!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.Label7.Location = New System.Drawing.Point(766, 121)
+        Me.Label7.Location = New System.Drawing.Point(1021, 149)
+        Me.Label7.Margin = New System.Windows.Forms.Padding(4, 0, 4, 0)
         Me.Label7.Name = "Label7"
-        Me.Label7.Size = New System.Drawing.Size(44, 18)
+        Me.Label7.Size = New System.Drawing.Size(55, 24)
         Me.Label7.TabIndex = 16
         Me.Label7.Text = "Suffix"
         '
@@ -236,9 +253,10 @@ Partial Class Form1
         '
         Me.Label8.AutoSize = True
         Me.Label8.Font = New System.Drawing.Font("Microsoft Sans Serif", 11.25!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.Label8.Location = New System.Drawing.Point(42, 184)
+        Me.Label8.Location = New System.Drawing.Point(56, 226)
+        Me.Label8.Margin = New System.Windows.Forms.Padding(4, 0, 4, 0)
         Me.Label8.Name = "Label8"
-        Me.Label8.Size = New System.Drawing.Size(96, 18)
+        Me.Label8.Size = New System.Drawing.Size(119, 24)
         Me.Label8.TabIndex = 17
         Me.Label8.Text = "Place of Birth"
         '
@@ -246,26 +264,31 @@ Partial Class Form1
         '
         Me.Label9.AutoSize = True
         Me.Label9.Font = New System.Drawing.Font("Microsoft Sans Serif", 11.25!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.Label9.Location = New System.Drawing.Point(345, 187)
+        Me.Label9.Location = New System.Drawing.Point(460, 230)
+        Me.Label9.Margin = New System.Windows.Forms.Padding(4, 0, 4, 0)
         Me.Label9.Name = "Label9"
-        Me.Label9.Size = New System.Drawing.Size(0, 18)
+        Me.Label9.Size = New System.Drawing.Size(0, 24)
         Me.Label9.TabIndex = 18
         '
         'brtDATE
         '
+        Me.brtDATE.CustomFormat = ""
         Me.brtDATE.Font = New System.Drawing.Font("Microsoft Sans Serif", 11.25!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.brtDATE.Location = New System.Drawing.Point(348, 206)
+        Me.brtDATE.Location = New System.Drawing.Point(464, 254)
+        Me.brtDATE.Margin = New System.Windows.Forms.Padding(4)
         Me.brtDATE.Name = "brtDATE"
-        Me.brtDATE.Size = New System.Drawing.Size(269, 24)
+        Me.brtDATE.Size = New System.Drawing.Size(357, 29)
         Me.brtDATE.TabIndex = 19
+        Me.brtDATE.Value = New Date(2025, 9, 23, 0, 0, 0, 0)
         '
         'Label10
         '
         Me.Label10.AutoSize = True
         Me.Label10.Font = New System.Drawing.Font("Microsoft Sans Serif", 11.25!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.Label10.Location = New System.Drawing.Point(659, 184)
+        Me.Label10.Location = New System.Drawing.Point(879, 226)
+        Me.Label10.Margin = New System.Windows.Forms.Padding(4, 0, 4, 0)
         Me.Label10.Name = "Label10"
-        Me.Label10.Size = New System.Drawing.Size(33, 18)
+        Me.Label10.Size = New System.Drawing.Size(45, 24)
         Me.Label10.TabIndex = 20
         Me.Label10.Text = "Age"
         '
@@ -273,47 +296,54 @@ Partial Class Form1
         '
         Me.Label11.AutoSize = True
         Me.Label11.Font = New System.Drawing.Font("Microsoft Sans Serif", 11.25!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.Label11.Location = New System.Drawing.Point(345, 182)
+        Me.Label11.Location = New System.Drawing.Point(460, 224)
+        Me.Label11.Margin = New System.Windows.Forms.Padding(4, 0, 4, 0)
         Me.Label11.Name = "Label11"
-        Me.Label11.Size = New System.Drawing.Size(73, 18)
+        Me.Label11.Size = New System.Drawing.Size(90, 24)
         Me.Label11.TabIndex = 21
         Me.Label11.Text = "Birth Date"
         '
         'cbboCIVIL
         '
+        Me.cbboCIVIL.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList
         Me.cbboCIVIL.Font = New System.Drawing.Font("Microsoft Sans Serif", 11.25!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
         Me.cbboCIVIL.FormattingEnabled = True
-        Me.cbboCIVIL.Location = New System.Drawing.Point(769, 205)
+        Me.cbboCIVIL.Items.AddRange(New Object() {"Single", "Married", "Widowed", "Divorced"})
+        Me.cbboCIVIL.Location = New System.Drawing.Point(1025, 252)
+        Me.cbboCIVIL.Margin = New System.Windows.Forms.Padding(4)
         Me.cbboCIVIL.Name = "cbboCIVIL"
-        Me.cbboCIVIL.Size = New System.Drawing.Size(128, 26)
+        Me.cbboCIVIL.Size = New System.Drawing.Size(169, 32)
         Me.cbboCIVIL.TabIndex = 22
         '
         'Label12
         '
         Me.Label12.AutoSize = True
         Me.Label12.Font = New System.Drawing.Font("Microsoft Sans Serif", 11.25!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.Label12.Location = New System.Drawing.Point(766, 184)
+        Me.Label12.Location = New System.Drawing.Point(1021, 226)
+        Me.Label12.Margin = New System.Windows.Forms.Padding(4, 0, 4, 0)
         Me.Label12.Name = "Label12"
-        Me.Label12.Size = New System.Drawing.Size(81, 18)
+        Me.Label12.Size = New System.Drawing.Size(99, 24)
         Me.Label12.TabIndex = 23
         Me.Label12.Text = "Civil Status"
         '
         'txtNATIONALITY
         '
         Me.txtNATIONALITY.Font = New System.Drawing.Font("Microsoft Sans Serif", 9.75!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.txtNATIONALITY.Location = New System.Drawing.Point(915, 207)
+        Me.txtNATIONALITY.Location = New System.Drawing.Point(1220, 255)
+        Me.txtNATIONALITY.Margin = New System.Windows.Forms.Padding(4)
         Me.txtNATIONALITY.Multiline = True
         Me.txtNATIONALITY.Name = "txtNATIONALITY"
-        Me.txtNATIONALITY.Size = New System.Drawing.Size(139, 26)
+        Me.txtNATIONALITY.Size = New System.Drawing.Size(184, 31)
         Me.txtNATIONALITY.TabIndex = 24
         '
         'Label13
         '
         Me.Label13.AutoSize = True
         Me.Label13.Font = New System.Drawing.Font("Microsoft Sans Serif", 11.25!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.Label13.Location = New System.Drawing.Point(912, 186)
+        Me.Label13.Location = New System.Drawing.Point(1216, 229)
+        Me.Label13.Margin = New System.Windows.Forms.Padding(4, 0, 4, 0)
         Me.Label13.Name = "Label13"
-        Me.Label13.Size = New System.Drawing.Size(76, 18)
+        Me.Label13.Size = New System.Drawing.Size(95, 24)
         Me.Label13.TabIndex = 25
         Me.Label13.Text = "Nationality"
         '
@@ -321,46 +351,51 @@ Partial Class Form1
         '
         Me.Label14.AutoSize = True
         Me.Label14.Font = New System.Drawing.Font("Microsoft Sans Serif", 14.25!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.Label14.Location = New System.Drawing.Point(49, 253)
+        Me.Label14.Location = New System.Drawing.Point(65, 311)
+        Me.Label14.Margin = New System.Windows.Forms.Padding(4, 0, 4, 0)
         Me.Label14.Name = "Label14"
-        Me.Label14.Size = New System.Drawing.Size(148, 24)
+        Me.Label14.Size = New System.Drawing.Size(189, 29)
         Me.Label14.TabIndex = 26
         Me.Label14.Text = "Contact Details"
         '
         'txtEMAILADD
         '
         Me.txtEMAILADD.Font = New System.Drawing.Font("Microsoft Sans Serif", 9.75!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.txtEMAILADD.Location = New System.Drawing.Point(48, 312)
+        Me.txtEMAILADD.Location = New System.Drawing.Point(64, 384)
+        Me.txtEMAILADD.Margin = New System.Windows.Forms.Padding(4)
         Me.txtEMAILADD.Multiline = True
         Me.txtEMAILADD.Name = "txtEMAILADD"
-        Me.txtEMAILADD.Size = New System.Drawing.Size(280, 24)
+        Me.txtEMAILADD.Size = New System.Drawing.Size(372, 29)
         Me.txtEMAILADD.TabIndex = 27
         '
         'txtCONTACT
         '
         Me.txtCONTACT.Font = New System.Drawing.Font("Microsoft Sans Serif", 9.75!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.txtCONTACT.Location = New System.Drawing.Point(348, 310)
+        Me.txtCONTACT.Location = New System.Drawing.Point(464, 382)
+        Me.txtCONTACT.Margin = New System.Windows.Forms.Padding(4)
         Me.txtCONTACT.Multiline = True
         Me.txtCONTACT.Name = "txtCONTACT"
-        Me.txtCONTACT.Size = New System.Drawing.Size(221, 26)
+        Me.txtCONTACT.Size = New System.Drawing.Size(293, 31)
         Me.txtCONTACT.TabIndex = 28
         '
         'txtTELEPHONE
         '
         Me.txtTELEPHONE.Font = New System.Drawing.Font("Microsoft Sans Serif", 9.75!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.txtTELEPHONE.Location = New System.Drawing.Point(595, 310)
+        Me.txtTELEPHONE.Location = New System.Drawing.Point(793, 382)
+        Me.txtTELEPHONE.Margin = New System.Windows.Forms.Padding(4)
         Me.txtTELEPHONE.Multiline = True
         Me.txtTELEPHONE.Name = "txtTELEPHONE"
-        Me.txtTELEPHONE.Size = New System.Drawing.Size(185, 24)
+        Me.txtTELEPHONE.Size = New System.Drawing.Size(245, 29)
         Me.txtTELEPHONE.TabIndex = 29
         '
         'Label15
         '
         Me.Label15.AutoSize = True
         Me.Label15.Font = New System.Drawing.Font("Microsoft Sans Serif", 11.25!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.Label15.Location = New System.Drawing.Point(50, 290)
+        Me.Label15.Location = New System.Drawing.Point(67, 357)
+        Me.Label15.Margin = New System.Windows.Forms.Padding(4, 0, 4, 0)
         Me.Label15.Name = "Label15"
-        Me.Label15.Size = New System.Drawing.Size(103, 18)
+        Me.Label15.Size = New System.Drawing.Size(132, 24)
         Me.Label15.TabIndex = 30
         Me.Label15.Text = "Email Address"
         '
@@ -368,9 +403,10 @@ Partial Class Form1
         '
         Me.Label16.AutoSize = True
         Me.Label16.Font = New System.Drawing.Font("Microsoft Sans Serif", 11.25!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.Label16.Location = New System.Drawing.Point(355, 288)
+        Me.Label16.Location = New System.Drawing.Point(473, 354)
+        Me.Label16.Margin = New System.Windows.Forms.Padding(4, 0, 4, 0)
         Me.Label16.Name = "Label16"
-        Me.Label16.Size = New System.Drawing.Size(117, 18)
+        Me.Label16.Size = New System.Drawing.Size(147, 24)
         Me.Label16.TabIndex = 31
         Me.Label16.Text = "Contact Number"
         '
@@ -378,9 +414,10 @@ Partial Class Form1
         '
         Me.Label17.AutoSize = True
         Me.Label17.Font = New System.Drawing.Font("Microsoft Sans Serif", 11.25!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.Label17.Location = New System.Drawing.Point(596, 289)
+        Me.Label17.Location = New System.Drawing.Point(795, 356)
+        Me.Label17.Margin = New System.Windows.Forms.Padding(4, 0, 4, 0)
         Me.Label17.Name = "Label17"
-        Me.Label17.Size = New System.Drawing.Size(77, 18)
+        Me.Label17.Size = New System.Drawing.Size(103, 24)
         Me.Label17.TabIndex = 32
         Me.Label17.Text = "Telephone"
         '
@@ -388,18 +425,20 @@ Partial Class Form1
         '
         Me.Label18.AutoSize = True
         Me.Label18.Font = New System.Drawing.Font("Microsoft Sans Serif", 12.0!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.Label18.Location = New System.Drawing.Point(49, 360)
+        Me.Label18.Location = New System.Drawing.Point(65, 443)
+        Me.Label18.Margin = New System.Windows.Forms.Padding(4, 0, 4, 0)
         Me.Label18.Name = "Label18"
-        Me.Label18.Size = New System.Drawing.Size(75, 20)
+        Me.Label18.Size = New System.Drawing.Size(92, 25)
         Me.Label18.TabIndex = 33
         Me.Label18.Text = "Address"
         '
         'rtbADDRESS
         '
         Me.rtbADDRESS.Font = New System.Drawing.Font("Microsoft Sans Serif", 12.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.rtbADDRESS.Location = New System.Drawing.Point(53, 396)
+        Me.rtbADDRESS.Location = New System.Drawing.Point(71, 487)
+        Me.rtbADDRESS.Margin = New System.Windows.Forms.Padding(4)
         Me.rtbADDRESS.Name = "rtbADDRESS"
-        Me.rtbADDRESS.Size = New System.Drawing.Size(987, 42)
+        Me.rtbADDRESS.Size = New System.Drawing.Size(1315, 51)
         Me.rtbADDRESS.TabIndex = 34
         Me.rtbADDRESS.Text = ""
         '
@@ -408,9 +447,10 @@ Partial Class Form1
         Me.btnCLEAR.BackColor = System.Drawing.Color.DarkRed
         Me.btnCLEAR.Font = New System.Drawing.Font("Microsoft Sans Serif", 9.75!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
         Me.btnCLEAR.ForeColor = System.Drawing.Color.White
-        Me.btnCLEAR.Location = New System.Drawing.Point(35, 643)
+        Me.btnCLEAR.Location = New System.Drawing.Point(47, 791)
+        Me.btnCLEAR.Margin = New System.Windows.Forms.Padding(4)
         Me.btnCLEAR.Name = "btnCLEAR"
-        Me.btnCLEAR.Size = New System.Drawing.Size(149, 38)
+        Me.btnCLEAR.Size = New System.Drawing.Size(199, 47)
         Me.btnCLEAR.TabIndex = 35
         Me.btnCLEAR.Text = "CLEAR"
         Me.btnCLEAR.UseVisualStyleBackColor = False
@@ -420,9 +460,10 @@ Partial Class Form1
         Me.btnSUBMIT.BackColor = System.Drawing.Color.LimeGreen
         Me.btnSUBMIT.Font = New System.Drawing.Font("Microsoft Sans Serif", 9.75!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
         Me.btnSUBMIT.ForeColor = System.Drawing.Color.White
-        Me.btnSUBMIT.Location = New System.Drawing.Point(905, 647)
+        Me.btnSUBMIT.Location = New System.Drawing.Point(1205, 791)
+        Me.btnSUBMIT.Margin = New System.Windows.Forms.Padding(4)
         Me.btnSUBMIT.Name = "btnSUBMIT"
-        Me.btnSUBMIT.Size = New System.Drawing.Size(149, 38)
+        Me.btnSUBMIT.Size = New System.Drawing.Size(199, 47)
         Me.btnSUBMIT.TabIndex = 36
         Me.btnSUBMIT.Text = "SUBMIT"
         Me.btnSUBMIT.UseVisualStyleBackColor = False
@@ -431,9 +472,10 @@ Partial Class Form1
         '
         Me.Label19.AutoSize = True
         Me.Label19.Font = New System.Drawing.Font("Microsoft Sans Serif", 14.25!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.Label19.Location = New System.Drawing.Point(425, 464)
+        Me.Label19.Location = New System.Drawing.Point(567, 571)
+        Me.Label19.Margin = New System.Windows.Forms.Padding(4, 0, 4, 0)
         Me.Label19.Name = "Label19"
-        Me.Label19.Size = New System.Drawing.Size(262, 24)
+        Me.Label19.Size = New System.Drawing.Size(332, 29)
         Me.Label19.TabIndex = 37
         Me.Label19.Text = "TERMS AND CONDITIONS"
         '
@@ -441,9 +483,10 @@ Partial Class Form1
         '
         Me.cbCONDI1.AutoSize = True
         Me.cbCONDI1.Font = New System.Drawing.Font("Segoe UI Semibold", 12.0!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.cbCONDI1.Location = New System.Drawing.Point(205, 503)
+        Me.cbCONDI1.Location = New System.Drawing.Point(273, 619)
+        Me.cbCONDI1.Margin = New System.Windows.Forms.Padding(4)
         Me.cbCONDI1.Name = "cbCONDI1"
-        Me.cbCONDI1.Size = New System.Drawing.Size(467, 25)
+        Me.cbCONDI1.Size = New System.Drawing.Size(582, 32)
         Me.cbCONDI1.TabIndex = 38
         Me.cbCONDI1.Text = "I confirm that the information I provided is true and correct."
         Me.cbCONDI1.UseVisualStyleBackColor = True
@@ -452,9 +495,10 @@ Partial Class Form1
         '
         Me.cbCONDI2.AutoSize = True
         Me.cbCONDI2.Font = New System.Drawing.Font("Segoe UI Semibold", 12.0!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.cbCONDI2.Location = New System.Drawing.Point(205, 534)
+        Me.cbCONDI2.Location = New System.Drawing.Point(273, 657)
+        Me.cbCONDI2.Margin = New System.Windows.Forms.Padding(4)
         Me.cbCONDI2.Name = "cbCONDI2"
-        Me.cbCONDI2.Size = New System.Drawing.Size(754, 25)
+        Me.cbCONDI2.Size = New System.Drawing.Size(947, 32)
         Me.cbCONDI2.TabIndex = 39
         Me.cbCONDI2.Text = "I consent to the school collecting and storing my data under the Philippine Data " &
     "Privacy Act of 2012."
@@ -465,9 +509,10 @@ Partial Class Form1
         Me.Label20.AutoSize = True
         Me.Label20.Font = New System.Drawing.Font("Microsoft Sans Serif", 12.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
         Me.Label20.ForeColor = System.Drawing.Color.DarkRed
-        Me.Label20.Location = New System.Drawing.Point(123, 118)
+        Me.Label20.Location = New System.Drawing.Point(164, 145)
+        Me.Label20.Margin = New System.Windows.Forms.Padding(4, 0, 4, 0)
         Me.Label20.Name = "Label20"
-        Me.Label20.Size = New System.Drawing.Size(15, 20)
+        Me.Label20.Size = New System.Drawing.Size(20, 25)
         Me.Label20.TabIndex = 40
         Me.Label20.Text = "*"
         '
@@ -476,9 +521,10 @@ Partial Class Form1
         Me.Label21.AutoSize = True
         Me.Label21.Font = New System.Drawing.Font("Microsoft Sans Serif", 12.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
         Me.Label21.ForeColor = System.Drawing.Color.DarkRed
-        Me.Label21.Location = New System.Drawing.Point(955, 120)
+        Me.Label21.Location = New System.Drawing.Point(1273, 148)
+        Me.Label21.Margin = New System.Windows.Forms.Padding(4, 0, 4, 0)
         Me.Label21.Name = "Label21"
-        Me.Label21.Size = New System.Drawing.Size(15, 20)
+        Me.Label21.Size = New System.Drawing.Size(20, 25)
         Me.Label21.TabIndex = 41
         Me.Label21.Text = "*"
         '
@@ -487,9 +533,10 @@ Partial Class Form1
         Me.Label22.AutoSize = True
         Me.Label22.Font = New System.Drawing.Font("Microsoft Sans Serif", 12.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
         Me.Label22.ForeColor = System.Drawing.Color.DarkRed
-        Me.Label22.Location = New System.Drawing.Point(134, 183)
+        Me.Label22.Location = New System.Drawing.Point(179, 225)
+        Me.Label22.Margin = New System.Windows.Forms.Padding(4, 0, 4, 0)
         Me.Label22.Name = "Label22"
-        Me.Label22.Size = New System.Drawing.Size(15, 20)
+        Me.Label22.Size = New System.Drawing.Size(20, 25)
         Me.Label22.TabIndex = 42
         Me.Label22.Text = "*"
         '
@@ -498,9 +545,10 @@ Partial Class Form1
         Me.Label23.AutoSize = True
         Me.Label23.Font = New System.Drawing.Font("Microsoft Sans Serif", 12.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
         Me.Label23.ForeColor = System.Drawing.Color.DarkRed
-        Me.Label23.Location = New System.Drawing.Point(425, 117)
+        Me.Label23.Location = New System.Drawing.Point(567, 144)
+        Me.Label23.Margin = New System.Windows.Forms.Padding(4, 0, 4, 0)
         Me.Label23.Name = "Label23"
-        Me.Label23.Size = New System.Drawing.Size(15, 20)
+        Me.Label23.Size = New System.Drawing.Size(20, 25)
         Me.Label23.TabIndex = 43
         Me.Label23.Text = "*"
         '
@@ -509,9 +557,10 @@ Partial Class Form1
         Me.Label24.AutoSize = True
         Me.Label24.Font = New System.Drawing.Font("Microsoft Sans Serif", 12.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
         Me.Label24.ForeColor = System.Drawing.Color.DarkRed
-        Me.Label24.Location = New System.Drawing.Point(413, 180)
+        Me.Label24.Location = New System.Drawing.Point(551, 222)
+        Me.Label24.Margin = New System.Windows.Forms.Padding(4, 0, 4, 0)
         Me.Label24.Name = "Label24"
-        Me.Label24.Size = New System.Drawing.Size(15, 20)
+        Me.Label24.Size = New System.Drawing.Size(20, 25)
         Me.Label24.TabIndex = 44
         Me.Label24.Text = "*"
         '
@@ -520,9 +569,10 @@ Partial Class Form1
         Me.Label25.AutoSize = True
         Me.Label25.Font = New System.Drawing.Font("Microsoft Sans Serif", 12.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
         Me.Label25.ForeColor = System.Drawing.Color.DarkRed
-        Me.Label25.Location = New System.Drawing.Point(846, 184)
+        Me.Label25.Location = New System.Drawing.Point(1128, 226)
+        Me.Label25.Margin = New System.Windows.Forms.Padding(4, 0, 4, 0)
         Me.Label25.Name = "Label25"
-        Me.Label25.Size = New System.Drawing.Size(15, 20)
+        Me.Label25.Size = New System.Drawing.Size(20, 25)
         Me.Label25.TabIndex = 45
         Me.Label25.Text = "*"
         '
@@ -531,9 +581,10 @@ Partial Class Form1
         Me.Label26.AutoSize = True
         Me.Label26.Font = New System.Drawing.Font("Microsoft Sans Serif", 12.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
         Me.Label26.ForeColor = System.Drawing.Color.DarkRed
-        Me.Label26.Location = New System.Drawing.Point(986, 183)
+        Me.Label26.Location = New System.Drawing.Point(1315, 225)
+        Me.Label26.Margin = New System.Windows.Forms.Padding(4, 0, 4, 0)
         Me.Label26.Name = "Label26"
-        Me.Label26.Size = New System.Drawing.Size(15, 20)
+        Me.Label26.Size = New System.Drawing.Size(20, 25)
         Me.Label26.TabIndex = 46
         Me.Label26.Text = "*"
         '
@@ -542,9 +593,10 @@ Partial Class Form1
         Me.Label27.AutoSize = True
         Me.Label27.Font = New System.Drawing.Font("Microsoft Sans Serif", 12.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
         Me.Label27.ForeColor = System.Drawing.Color.DarkRed
-        Me.Label27.Location = New System.Drawing.Point(468, 286)
+        Me.Label27.Location = New System.Drawing.Point(624, 352)
+        Me.Label27.Margin = New System.Windows.Forms.Padding(4, 0, 4, 0)
         Me.Label27.Name = "Label27"
-        Me.Label27.Size = New System.Drawing.Size(15, 20)
+        Me.Label27.Size = New System.Drawing.Size(20, 25)
         Me.Label27.TabIndex = 47
         Me.Label27.Text = "*"
         '
@@ -553,9 +605,10 @@ Partial Class Form1
         Me.Label28.AutoSize = True
         Me.Label28.Font = New System.Drawing.Font("Microsoft Sans Serif", 12.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
         Me.Label28.ForeColor = System.Drawing.Color.DarkRed
-        Me.Label28.Location = New System.Drawing.Point(148, 287)
+        Me.Label28.Location = New System.Drawing.Point(197, 353)
+        Me.Label28.Margin = New System.Windows.Forms.Padding(4, 0, 4, 0)
         Me.Label28.Name = "Label28"
-        Me.Label28.Size = New System.Drawing.Size(15, 20)
+        Me.Label28.Size = New System.Drawing.Size(20, 25)
         Me.Label28.TabIndex = 48
         Me.Label28.Text = "*"
         '
@@ -564,9 +617,10 @@ Partial Class Form1
         Me.Label29.AutoSize = True
         Me.Label29.Font = New System.Drawing.Font("Microsoft Sans Serif", 12.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
         Me.Label29.ForeColor = System.Drawing.Color.DarkRed
-        Me.Label29.Location = New System.Drawing.Point(123, 360)
+        Me.Label29.Location = New System.Drawing.Point(164, 443)
+        Me.Label29.Margin = New System.Windows.Forms.Padding(4, 0, 4, 0)
         Me.Label29.Name = "Label29"
-        Me.Label29.Size = New System.Drawing.Size(15, 20)
+        Me.Label29.Size = New System.Drawing.Size(20, 25)
         Me.Label29.TabIndex = 49
         Me.Label29.Text = "*"
         '
@@ -575,18 +629,33 @@ Partial Class Form1
         Me.Label30.AutoSize = True
         Me.Label30.Font = New System.Drawing.Font("Microsoft Sans Serif", 12.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
         Me.Label30.ForeColor = System.Drawing.Color.DarkRed
-        Me.Label30.Location = New System.Drawing.Point(683, 462)
+        Me.Label30.Location = New System.Drawing.Point(911, 569)
+        Me.Label30.Margin = New System.Windows.Forms.Padding(4, 0, 4, 0)
         Me.Label30.Name = "Label30"
-        Me.Label30.Size = New System.Drawing.Size(15, 20)
+        Me.Label30.Size = New System.Drawing.Size(20, 25)
         Me.Label30.TabIndex = 50
         Me.Label30.Text = "*"
         '
+        'viewBTN
+        '
+        Me.viewBTN.BackColor = System.Drawing.Color.Yellow
+        Me.viewBTN.Font = New System.Drawing.Font("Microsoft Sans Serif", 9.75!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.viewBTN.ForeColor = System.Drawing.Color.FromArgb(CType(CType(64, Byte), Integer), CType(CType(64, Byte), Integer), CType(CType(64, Byte), Integer))
+        Me.viewBTN.Location = New System.Drawing.Point(995, 791)
+        Me.viewBTN.Margin = New System.Windows.Forms.Padding(4)
+        Me.viewBTN.Name = "viewBTN"
+        Me.viewBTN.Size = New System.Drawing.Size(199, 47)
+        Me.viewBTN.TabIndex = 51
+        Me.viewBTN.Text = "VIEW"
+        Me.viewBTN.UseVisualStyleBackColor = False
+        '
         'Form1
         '
-        Me.AutoScaleDimensions = New System.Drawing.SizeF(6.0!, 13.0!)
+        Me.AutoScaleDimensions = New System.Drawing.SizeF(8.0!, 16.0!)
         Me.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font
         Me.BackColor = System.Drawing.SystemColors.InactiveCaption
-        Me.ClientSize = New System.Drawing.Size(1079, 686)
+        Me.ClientSize = New System.Drawing.Size(1439, 844)
+        Me.Controls.Add(Me.viewBTN)
         Me.Controls.Add(Me.Label30)
         Me.Controls.Add(Me.Label29)
         Me.Controls.Add(Me.Label28)
@@ -636,6 +705,7 @@ Partial Class Form1
         Me.Controls.Add(Me.txtFN)
         Me.Controls.Add(Me.txtMI)
         Me.Controls.Add(Me.txtLN)
+        Me.Margin = New System.Windows.Forms.Padding(4)
         Me.Name = "Form1"
         Me.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen
         Me.Text = "I confirm that the information I provided is true and correct."
@@ -694,4 +764,5 @@ Partial Class Form1
     Friend WithEvents Label28 As Label
     Friend WithEvents Label29 As Label
     Friend WithEvents Label30 As Label
+    Friend WithEvents viewBTN As Button
 End Class
