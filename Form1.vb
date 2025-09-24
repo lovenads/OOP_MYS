@@ -50,7 +50,7 @@ Public Class Form1
         End If
 
         Dim namePattern As String = "^[A-Za-z\s]+$"
-        Dim initialPattern As String = "^[A-Z]$"
+        Dim initialPattern As String = "^[A-Za-z]{1,2}$"
         Dim emailPattern As String = "^[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}$"
         Dim numberPattern As String = "^(?:(?:\+63|0)9\d{9}|(?:\(?\d{2,4}\)?[- ]?)?\d{7})$"
         Dim addressPattern As String = "^[A-Za-z0-9\s,.-]+$"
@@ -72,7 +72,7 @@ Public Class Form1
 
         If middleInitialInputs <> "" Then
             If Not String.IsNullOrWhiteSpace(txtMI.Text) AndAlso Not Regex.IsMatch(txtMI.Text, initialPattern) Then
-                MessageBox.Show("Middle Initial must be a single uppercase letter.", "Validation Error", MessageBoxButtons.OK, MessageBoxIcon.Warning)
+                MessageBox.Show("Middle Initial must be a 1 to 2 letters only.", "Validation Error", MessageBoxButtons.OK, MessageBoxIcon.Warning)
                 txtMI.Focus()
                 Return False
             End If
